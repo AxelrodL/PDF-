@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自動改名小工具 (模組化版)</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h2>📁 檔案自動命名工具 (模組化精準版)</h2>
+    <p>保留了最穩定精準的「括號修復與超長系所」核心邏輯，並已徹底模組化以便於維護。</p>
+    <p class="notice">⚠️ 請使用 <b>Google Chrome</b> 或 <b>Microsoft Edge</b> 瀏覽器執行。</p>
+    
+    <button id="startBtn" onclick="processFolder()">選擇資料夾並開始處理</button>
+
+    <h3>處理日誌：</h3>
+    <textarea id="log" class="log-area" readonly></textarea>
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/image-parser.js"></script>
+<script src="js/pdf-parser.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>
